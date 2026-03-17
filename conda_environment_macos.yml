@@ -1,0 +1,46 @@
+name: forgetmi-mac
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  # Python version
+  - python=3.9
+
+  # Core ML libraries (PyTorch for macOS ARM64)
+  - pytorch::pytorch
+  - pytorch::torchvision
+  - pytorch::torchaudio
+
+  # Data processing
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - scikit-image
+
+  # NLP & transformers
+  - transformers
+
+  # Medical imaging
+  - pydicom
+
+  # Utilities
+  - tqdm
+  - matplotlib
+  - pillow
+  - pyyaml
+
+  # Development tools
+  - jupyter
+  - ipython
+  - ipykernel
+
+  # System libraries
+  - certifi
+  - openssl
+
+  # Additional tools via pip
+  - pip
+  - setuptools
+  - wheel
